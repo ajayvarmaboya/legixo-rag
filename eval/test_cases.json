@@ -1,0 +1,96 @@
+[
+  {
+    "id": 1,
+    "question": "What is the notice period?",
+    "expected_sources": [
+      "02_employment_agreement_excerpt.md"
+    ],
+    "answerable": true
+  },
+  {
+    "id": 2,
+    "question": "What must the employee hand over during the notice period?",
+    "expected_sources": [
+      "02_employment_agreement_excerpt.md"
+    ],
+    "answerable": true
+  },
+  {
+    "id": 3,
+    "question": "How long does the non-compete restriction last?",
+    "expected_sources": [
+      "02_employment_agreement_excerpt.md"
+    ],
+    "answerable": true
+  },
+  {
+    "id": 4,
+    "question": "How many days before the listed date must written arguments be filed?",
+    "expected_sources": [
+      "03_hearing_notice_template.md"
+    ],
+    "answerable": true
+  },
+  {
+    "id": 5,
+    "question": "What time are arguments on invoice set-off listed for Case CV-2024-8812?",
+    "expected_sources": [
+      "03_hearing_notice_template.md"
+    ],
+    "answerable": true
+  },
+  {
+    "id": 6,
+    "question": "What is the mandatory mediation period?",
+    "expected_sources": [
+      "04_statute_style_excerpt_fictional.md"
+    ],
+    "answerable": true
+  },
+  {
+    "id": 7,
+    "question": "What interest rate may be awarded when a contract fixes no rate?",
+    "expected_sources": [
+      "04_statute_style_excerpt_fictional.md"
+    ],
+    "answerable": true
+  },
+  {
+    "id": 8,
+    "question": "What percentage did Northfield offer to pay?",
+    "expected_sources": [
+      "05_counsel_notes_settlement.md"
+    ],
+    "answerable": true
+  },
+  {
+    "id": 9,
+    "question": "What percentage was the client instructed to counter with?",
+    "expected_sources": [
+      "05_counsel_notes_settlement.md"
+    ],
+    "answerable": true
+  },
+  {
+    "id": 10,
+    "question": "What is the monthly rent for Unit 4B?",
+    "expected_sources": [
+      "06_property_lease_clause.md"
+    ],
+    "answerable": true
+  },
+  {
+    "id": 11,
+    "question": "What was the security deposit for Unit 4B?",
+    "expected_sources": [
+      "06_property_lease_clause.md"
+    ],
+    "answerable": true
+  },
+  {
+    "id": 12,
+    "question": "What is the capital of France?",
+    "expected_sources": [],
+    "answerable": false
+  }
+]
